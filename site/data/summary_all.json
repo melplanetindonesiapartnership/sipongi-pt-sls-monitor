@@ -1,15 +1,15 @@
 {
-  "last_updated_wib": "2026-11-29T14:25:21+07:00",
+  "last_updated_wib": "2026-11-30T15:19:36+07:00",
   "companies": [
     {
       "pt_id": "pt_sls",
       "pt_name": "PT SLS",
       "province_code": "12",
       "province_name": "Kalimantan Selatan",
-      "period_start": "2026-10-31",
-      "period_end": "2026-11-29",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
       "timezone": "Asia/Jakarta",
-      "total_response_sipongi": 1086,
+      "total_response_sipongi": 989,
       "total": 11,
       "total_within_5km": 11,
       "inside_hgu": 1,
@@ -30,18 +30,18 @@
       "status": "Belum dapat dibandingkan",
       "radius_km": 5,
       "source": "SIPONGI KEMENHUT",
-      "last_updated_wib": "2026-11-29T14:25:21+07:00",
-      "last_updated_utc": "2026-11-29T07:25:21Z"
+      "last_updated_wib": "2026-11-30T15:19:36+07:00",
+      "last_updated_utc": "2026-11-30T08:19:36Z"
     },
     {
       "pt_id": "pt_bsl",
       "pt_name": "PT Bintang Sawit Lestari",
       "province_code": "11",
       "province_name": "Kalimantan Barat",
-      "period_start": "2026-10-31",
-      "period_end": "2026-11-29",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
       "timezone": "Asia/Jakarta",
-      "total_response_sipongi": 353,
+      "total_response_sipongi": 346,
       "total": 0,
       "total_within_5km": 0,
       "inside_hgu": 0,
@@ -62,18 +62,18 @@
       "status": "Belum dapat dibandingkan",
       "radius_km": 5,
       "source": "SIPONGI KEMENHUT",
-      "last_updated_wib": "2026-11-29T14:25:21+07:00",
-      "last_updated_utc": "2026-11-29T07:25:21Z"
+      "last_updated_wib": "2026-11-30T15:19:36+07:00",
+      "last_updated_utc": "2026-11-30T08:19:36Z"
     },
     {
       "pt_id": "pt_btl",
       "pt_name": "PT Bumi Tata Lestari",
       "province_code": "11",
       "province_name": "Kalimantan Barat",
-      "period_start": "2026-10-31",
-      "period_end": "2026-11-29",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
       "timezone": "Asia/Jakarta",
-      "total_response_sipongi": 353,
+      "total_response_sipongi": 346,
       "total": 1,
       "total_within_5km": 1,
       "inside_hgu": 0,
@@ -94,18 +94,18 @@
       "status": "Belum dapat dibandingkan",
       "radius_km": 5,
       "source": "SIPONGI KEMENHUT",
-      "last_updated_wib": "2026-11-29T14:25:21+07:00",
-      "last_updated_utc": "2026-11-29T07:25:21Z"
+      "last_updated_wib": "2026-11-30T15:19:36+07:00",
+      "last_updated_utc": "2026-11-30T08:19:36Z"
     },
     {
       "pt_id": "pt_pas",
       "pt_name": "PT Plantindo Agro Subur",
       "province_code": "12",
       "province_name": "Kalimantan Selatan",
-      "period_start": "2026-10-31",
-      "period_end": "2026-11-29",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
       "timezone": "Asia/Jakarta",
-      "total_response_sipongi": 1086,
+      "total_response_sipongi": 989,
       "total": 1,
       "total_within_5km": 1,
       "inside_hgu": 0,
@@ -126,8 +126,8 @@
       "status": "Belum dapat dibandingkan",
       "radius_km": 5,
       "source": "SIPONGI KEMENHUT",
-      "last_updated_wib": "2026-11-29T14:25:21+07:00",
-      "last_updated_utc": "2026-11-29T07:25:21Z"
+      "last_updated_wib": "2026-11-30T15:19:36+07:00",
+      "last_updated_utc": "2026-11-30T08:19:36Z"
     }
   ]
 }
