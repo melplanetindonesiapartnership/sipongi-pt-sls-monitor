@@ -3,10 +3,10 @@
   "pt_name": "PT SLS",
   "province_code": "12",
   "province_name": "Kalimantan Selatan",
-  "period_start": "2026-11-08",
-  "period_end": "2026-12-07",
+  "period_start": "2026-11-09",
+  "period_end": "2026-12-08",
   "timezone": "Asia/Jakarta",
-  "total_response_sipongi": 624,
+  "total_response_sipongi": 612,
   "total": 1,
   "total_within_5km": 1,
   "inside_hgu": 1,
@@ -27,6 +27,6 @@
   "status": "Belum dapat dibandingkan",
   "radius_km": 5,
   "source": "SIPONGI KEMENHUT",
-  "last_updated_wib": "2026-12-07T15:07:17+07:00",
-  "last_updated_utc": "2026-12-07T08:07:17Z"
+  "last_updated_wib": "2026-12-08T17:54:59+07:00",
+  "last_updated_utc": "2026-12-08T10:54:59Z"
 }

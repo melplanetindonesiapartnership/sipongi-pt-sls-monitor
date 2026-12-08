@@ -4,8 +4,8 @@
   "properties": {
     "pt_id": "pt_sls",
     "pt_name": "PT SLS",
-    "period_start": "2026-11-08",
-    "period_end": "2026-12-07",
+    "period_start": "2026-11-09",
+    "period_end": "2026-12-08",
     "radius_km": 5
   },
   "features": [
