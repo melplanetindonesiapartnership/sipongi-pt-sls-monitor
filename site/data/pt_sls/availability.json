@@ -2,11 +2,11 @@
   "pt_id": "pt_sls",
   "pt_name": "PT SLS",
   "province_code": "12",
-  "latest_data_date": "2026-11-10",
-  "latest_data_count": 1,
-  "query_start": "2026-11-10",
-  "query_end": "2026-12-09",
+  "latest_data_date": null,
+  "latest_data_count": 0,
+  "query_start": "2026-11-11",
+  "query_end": "2026-12-10",
   "timezone": "Asia/Jakarta",
   "source": "SIPONGI KEMENHUT",
-  "last_updated_wib": "2026-12-09T18:19:30+07:00"
+  "last_updated_wib": "2026-12-10T21:27:10+07:00"
 }
