@@ -3,10 +3,10 @@
   "pt_name": "PT Bumi Tata Lestari",
   "date": "2026-11-30",
   "query_period": {
-    "from": "2026-11-11",
-    "to": "2026-12-10"
+    "from": "2026-11-12",
+    "to": "2026-12-11"
   },
-  "generated_wib": "2026-12-10T21:27:10+07:00",
+  "generated_wib": "2026-12-11T22:03:44+07:00",
   "hotspot_count": 0,
   "features": []
 }
