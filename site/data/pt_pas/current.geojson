@@ -4,8 +4,8 @@
   "properties": {
     "pt_id": "pt_pas",
     "pt_name": "PT Plantindo Agro Subur",
-    "period_start": "2026-11-15",
-    "period_end": "2026-12-14",
+    "period_start": "2026-11-17",
+    "period_end": "2026-12-16",
     "radius_km": 5
   },
   "features": [
