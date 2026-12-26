@@ -4,9 +4,9 @@
   "province_code": "12",
   "latest_data_date": null,
   "latest_data_count": 0,
-  "query_start": "2026-11-26",
-  "query_end": "2026-12-25",
+  "query_start": "2026-11-27",
+  "query_end": "2026-12-26",
   "timezone": "Asia/Jakarta",
   "source": "SIPONGI KEMENHUT",
-  "last_updated_wib": "2026-12-25T12:58:24+07:00"
+  "last_updated_wib": "2026-12-26T12:51:22+07:00"
 }
