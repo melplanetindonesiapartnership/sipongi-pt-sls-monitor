@@ -3,10 +3,10 @@
   "pt_name": "PT SLS",
   "date": "2026-12-23",
   "query_period": {
-    "from": "2026-11-27",
-    "to": "2026-12-26"
+    "from": "2026-11-28",
+    "to": "2026-12-27"
   },
-  "generated_wib": "2026-12-26T12:51:22+07:00",
+  "generated_wib": "2026-12-27T12:43:25+07:00",
   "hotspot_count": 0,
   "features": []
 }
