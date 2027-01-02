@@ -3,10 +3,10 @@
   "pt_name": "PT Plantindo Agro Subur",
   "date": "2026-12-05",
   "query_period": {
-    "from": "2026-12-03",
-    "to": "2027-01-01"
+    "from": "2026-12-04",
+    "to": "2027-01-02"
   },
-  "generated_wib": "2027-01-01T13:51:55+07:00",
+  "generated_wib": "2027-01-02T13:09:31+07:00",
   "hotspot_count": 0,
   "features": []
 }

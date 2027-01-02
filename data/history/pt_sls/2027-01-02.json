@@ -1,0 +1,12 @@
+{
+  "pt_id": "pt_sls",
+  "pt_name": "PT SLS",
+  "date": "2027-01-02",
+  "query_period": {
+    "from": "2026-12-04",
+    "to": "2027-01-02"
+  },
+  "generated_wib": "2027-01-02T13:09:31+07:00",
+  "hotspot_count": 0,
+  "features": []
+}
